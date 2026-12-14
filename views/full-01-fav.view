@@ -1,0 +1,35 @@
+v2
+header	Lucid	Full	0
+sec	Favourites	fav	1
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Favourites	1	8	0
+row	Heal		fav.heal	0		0	0	action
+row	Repair vehicle	get into a vehicle first	fav.repair_vehicle	0		0	0	action
+row	To map marker		fav.to_map_marker	0		0	0	action
+row	Clear wanted		fav.clear_wanted	0		0	0	action
+row	Invincible		fav.invincible	0		0	0	toggle	0
+row	Repeat last spawn	no successful spawn to repeat	fav.repeat_last_spawn	0		0	0	action
+row	Fill ammo		fav.fill_ammo	0		0	0	action
+row	Noon		fav.noon	0		0	0	action
+side	Full health now. Also gets you up when you are down.			Once	Heal	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	left	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

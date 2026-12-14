@@ -1,0 +1,32 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	1
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Police	1	5	0
+row	Wanted level		police.wanted_level	0		0	0	stars	0	6
+row	Clear wanted		police.clear_wanted	0		0	0	action
+row	Never wanted		police.never_wanted	0		0	0	toggle	0
+row	Highest level allowed		police.highest_level_allowed	0		0	0	stars	6	6
+row	Police ignore crimes		police.police_ignore_crimes	0		0	0	toggle	0
+side	Set the wanted level now.	0 of 6		Once	Wanted level	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

@@ -1,0 +1,30 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	1
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Parts	2	3	1
+row	Slot 3: 000000a1		vehicles.part.00000003.000000a1	0		0	0	toggle	1
+row	Slot 3: 000000a2		vehicles.part.00000003.000000a2	0		0	0	toggle	0
+row	Slot 5: 000000b1		vehicles.part.00000005.000000b1	0		0	0	toggle	0
+side	A fits or removes this part. Fitting a part may replace one in the same slot.	off		Once	Slot 3: 000000a2	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A

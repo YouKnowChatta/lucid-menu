@@ -1,0 +1,35 @@
+v2
+header	Lucid	Full	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	1
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Camera	1	8	0
+row	Free camera		camera.free_camera	0		1	0	action
+row	Field of view	start the camera first	camera.field_of_view	0		0	0	slider	15	15	15	110	
+row	Body camera		camera.body_camera	0		1	0	action
+row	Filters		camera.filters	0		0	0	submenu	
+row	Camera shake		camera.camera_shake	0		0	0	choice	Off		Off	Hand	Drunk
+row	Hide HUD		camera.hide_hud	0		0	0	toggle	0
+row	Hide minimap		camera.hide_minimap	0		0	0	toggle	0
+row	Show position		camera.show_position	0		0	0	toggle	0
+side	Leave your body and fly the camera.			Running	Free camera	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	left	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

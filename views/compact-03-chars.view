@@ -1,0 +1,35 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	1
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Jason & Lucia	1	8	0
+row	Playing as		chars.playing_as	0		0	0	readout	unknown
+row	Criminal profile	profile unavailable	chars.criminal_profile	1		0	0	choice		unknown	Psycho	Violent	Hardened	Professional
+row	Hold profile		chars.hold_profile	1		0	0	toggle	0
+row	Relationship	relationship unavailable	chars.relationship	1		0	0	choice		unknown	Running on Empty	Not So Hot	Crazy in Love	Hot Together
+row	Hold relationship		chars.hold_relationship	1		0	0	toggle	0
+row	Per character		chars.per_character	0		0	0	submenu	Jason · Lucia
+row	Presets		chars.presets	1		0	0	submenu	your own
+row	Play as		chars.play_as	0		0	0	submenu	
+side	Who you control right now.	unknown			Playing as	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

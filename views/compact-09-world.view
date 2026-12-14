@@ -1,0 +1,38 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	1
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	World	1	11	0
+row	Time		world.time	0		1	0	choice		21:40	Morning	Noon	Evening	Night
+row	Freeze clock		world.freeze_clock	0		0	0	toggle	0
+row	Day length		world.day_length	0		0	0	slider	100	100	10	200	%
+row	Date		world.date	0		0	0	submenu	
+row	Weather		world.weather	0		0	0	submenu	Natural
+row	Rain		world.rain	0		0	0	slider	0	0	0	100	%
+row	Ground snow		world.ground_snow	0		0	0	slider	0	0	0	100	%
+row	Slow motion		world.slow_motion	0		0	0	slider	100	100	5	100	%
+row	Traffic		world.traffic	0		0	0	slider	100	100	0	100	%
+row	Parked cars		world.parked_cars	0		0	0	slider	100	100	0	100	%
+row	Fires and explosions		world.fires_and_explosions	0		0	0	submenu	
+side	Set the clock. Opens a dial for the exact time.	21:40		Once	Time	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

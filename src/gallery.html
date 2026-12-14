@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucid · Menu explorer</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#3de0c2;--rule:#303d48}
+body{margin:0;background:#0b1015;color:#eef4f6;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1260px;margin:auto;padding:clamp(14px,3vw,36px)}
+header,.brand,.tools,.switch,.stepper,footer{display:flex;align-items:center;gap:10px}
+header,footer{justify-content:space-between;flex-wrap:wrap}
+header{margin-bottom:22px}
+.brand{font-weight:700;font-size:23px;letter-spacing:-.8px}
+.brand svg{width:28px;height:28px}
+.brand span{font-size:13px;letter-spacing:.01em;font-weight:500;color:#a0afb9;padding-left:12px;border-left:1px solid var(--rule)}
+button,select{color:inherit;font:inherit;cursor:pointer;background:transparent;border:1px solid transparent;border-radius:8px;padding:8px 12px;line-height:1.4}
+button:hover,select:hover{background:#20303a;color:white}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.switch{gap:2px;border:1px solid var(--rule);padding:3px;border-radius:11px;color:#b4c0c9}
+.switch button{font-size:13px;font-weight:600;padding:6px 13px}
+.switch button[aria-pressed=true]{background:#203d3b;color:#79f1dc}
+select{display:none;border-color:var(--rule);background:#131c24}
+.workspace{display:grid;grid-template-columns:187px minmax(0,1fr);gap:22px}
+nav{display:flex;flex-direction:column;gap:1px}
+nav button{text-align:left;padding:6px 10px;color:#bcc8d0;font-size:14px}
+nav button[aria-current=true]{background:#16332f;color:#72efda;font-weight:600}
+nav button span{display:inline-block;width:29px;font:11px ui-monospace,monospace;opacity:.68}
+nav button:nth-child(15){margin-top:10px;border-top:1px solid var(--rule);border-radius:0 0 8px 8px;padding-top:11px}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 100% 3%,#946c59 0,transparent 48%),radial-gradient(ellipse at 6% 100%,#196365,transparent 56%),linear-gradient(142deg,#243549,#3d415d 55%,#17252e);border:1px solid #374350;min-height:490px}
+.stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff24 .8px,transparent .85px);background-size:18px 18px;mask-image:linear-gradient(120deg,#000,transparent 46%,#000)}
+#picture{position:absolute;inset:clamp(12px,2vw,30px);display:flex;align-items:center;justify-content:center}
+#picture svg{max-width:100%;max-height:100%;height:auto}
+footer{padding-top:14px;color:#a3b1bc;font-size:13px}
+strong{color:#e6f2f2;font-size:15px}
+.stepper button{border:1px solid var(--rule);width:38px;padding:6px 0;color:white;font-size:18px}
+#count{font:12px ui-monospace,monospace}
+@media(max-width:870px){nav{display:none}.workspace{display:block}select{display:block}.stage{min-height:0;aspect-ratio:1.36}.tools{width:100%;justify-content:space-between}.brand{font-size:21px}header{margin-bottom:14px}}
+@media(max-width:520px){.stage{aspect-ratio:1.12}.switch button{padding:6px 9px}select{max-width:50%;font-size:14px}footer{font-size:12px}.stepper{gap:6px}.hint{display:none}}
+</style>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#3de0c2" d="M9 2h8L9 23h20l-3 7H0z"/><path fill="#b2fff2" d="M21 8h8l-4 11h-8z"/></svg>Lucid<span>Menu explorer</span></div>
+<div class="tools">
+<select id="choose" aria-label="Screen"></select>
+<div class="switch" aria-label="Menu layout" role="group"><button id="full">Full</button><button id="compact">Compact</button></div>
+</div>
+</header>
+<div class="workspace">
+<nav aria-label="Screens"></nav>
+<section class="stage" aria-label="Menu preview"><div id="picture" role="img"></div></section>
+</div>
+<footer>
+<div aria-live="polite"><strong id="title"></strong> &nbsp;·&nbsp; Offline preview</div>
+<div class="stepper"><span class="hint">Left / right to browse &nbsp;·&nbsp; C to switch layout</span><button id="prev" aria-label="Previous screen">←</button><span id="count"></span><button id="next" aria-label="Next screen">→</button></div>
+</footer>
+</main>
+<script>
+const screens = {{screens}};
+const byId = name => document.getElementById(name);
+const nav = document.querySelector("nav");
+const choice = byId("choose");
+const frame = byId("picture");
+const pad = n => String(n).padStart(2,"0");
+let index = 2;
+let layout = "full";
+const buttons = screens.map((screen,i) => {
+  const button = document.createElement("button");
+  const number = document.createElement("span");
+  number.textContent = pad(i+1);
+  button.append(number,screen.title);
+  button.onclick = () => show(i);
+  nav.append(button);
+  choice.add(new Option(screen.title,i));
+  return button;
+});
+function show(i,mode=layout){
+  index = (i+screens.length)%screens.length;
+  layout = mode;
+  const screen = screens[index];
+  frame.innerHTML = screen[layout];
+  frame.setAttribute("aria-label",screen.title+" in "+layout+" layout");
+  choice.value = String(index);
+  byId("title").textContent = screen.title;
+  byId("count").textContent = pad(index+1)+" / "+pad(screens.length);
+  buttons.forEach((button,j) => button.setAttribute("aria-current",String(j===index)));
+  for(const form of ["full","compact"]) byId(form).setAttribute("aria-pressed",String(layout===form));
+}
+choice.onchange = () => show(Number(choice.value));
+byId("prev").onclick = () => show(index-1);
+byId("next").onclick = () => show(index+1);
+byId("full").onclick = () => show(index,"full");
+byId("compact").onclick = () => show(index,"compact");
+document.addEventListener("keydown",event => {
+  if(event.target===choice || event.ctrlKey || event.altKey || event.metaKey) return;
+  if(event.key==="ArrowLeft") show(index-1);
+  else if(event.key==="ArrowRight") show(index+1);
+  else if(event.key.toLowerCase()==="c") show(index,layout==="full"?"compact":"full");
+  else return;
+  event.preventDefault();
+});
+show(index);
+</script>
+</html>

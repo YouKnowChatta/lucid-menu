@@ -1,0 +1,40 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	1
+page	Settings	1	13	0
+row	Menu name		settings.menu_name	0		0	0	readout	Lucid
+row	Accent colour		settings.accent_colour	0		0	0	choice	#3de0c2		#3de0c2	#ff7a59	#b18cff	#ffd166	#5cc8ff	#ff5fa2
+row	Layout		settings.layout	0		0	0	choice	Compact		Full	Compact
+row	Side		settings.side	0		0	0	choice	Right		Left	Right
+row	Text size		settings.text_size	0		0	0	slider	1	1	0	2	
+row	Panel strength		settings.panel_strength	0		0	0	slider	90	90	0	100	%
+row	Sounds		settings.sounds	0		0	0	toggle	1
+row	Open with		settings.open_with	0		0	0	submenu	RB + D-pad left
+row	Edit favourites		settings.edit_favourites	0		0	0	submenu	
+row	Hotkeys		settings.hotkeys	0		0	0	submenu	
+row	On at start		settings.on_at_start	0		0	0	submenu	0
+row	Compatibility		settings.compatibility	0		0	0	submenu	
+row	Release everything		settings.release_everything	0		0	0	action
+side	The name shown in the header. Change menu_name in [trainer]. Default: Lucid.	Lucid			Menu name	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

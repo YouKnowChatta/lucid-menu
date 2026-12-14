@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.view whitespace=-blank-at-eol
+index.html linguist-generated=true
+preview.svg linguist-generated=true

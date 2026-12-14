@@ -1,0 +1,30 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	1
+sec	Story	story	0
+sec	Settings	settings	0
+page	Appearance	1	3	0
+row	Outfits		look.outfits	1		0	0	submenu	0 saved
+row	Take off pieces		look.take_off_pieces	1		0	0	submenu	
+row	Clothing variants		look.variants	1		0	0	submenu	
+side	Save what you wear and put it on again later.	0 saved		Once	Outfits	1	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

@@ -1,0 +1,34 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	1
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Teleport	1	7	0
+row	To map marker		teleport.to_map_marker	0		0	0	action
+row	Step forward		teleport.step_forward	0		0	0	action
+row	Saved places		teleport.saved_places	0		0	0	submenu	0
+row	Save this place		teleport.save_this_place	0		0	0	action
+row	Regions		teleport.regions	0		0	0	submenu	6
+row	Coordinates		teleport.coordinates	0		0	0	submenu	
+row	Clear map marker		teleport.clear_map_marker	0		0	0	action
+side	Takes you to your marker and waits for the ground to load.			Running	To map marker	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

@@ -1,0 +1,39 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	1
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Player	1	12	0
+row	Heal		player.heal	0		0	0	action
+row	Armour		player.armour	1		0	0	action
+row	Health		player.health	0		0	0	slider	160	160	1	200	
+row	Invincible		player.invincible	0		0	0	toggle	0
+row	Damage protection		player.damage_protection	0		0	0	submenu	8 kinds
+row	Unlimited stamina		player.unlimited_stamina	0		0	0	toggle	0
+row	Sprint speed		player.sprint_speed	0		0	0	slider	100	100	100	200	%
+row	Move on foot		player.free_movement	0		0	0	submenu	
+row	High jump		player.high_jump	0		0	0	action
+row	Never fall over		player.never_fall_over	0		0	0	toggle	0
+row	Invisible		player.invisible	0		0	0	toggle	0
+row	Cash		player.cash	1		0	0	submenu	add or remove
+side	Full health now. Also gets you up when you are down.			Once	Heal	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB

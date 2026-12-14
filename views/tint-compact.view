@@ -1,0 +1,32 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	0
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	1
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Tint	2	5	1
+row	Colour		vehicles.tint	0		0	0	colour	ff4060
+row	Red		vehicles.red	0		0	0	slider	255	32	0	255	
+row	Green		vehicles.green	0		0	0	slider	64	64	0	255	
+row	Blue		vehicles.blue	0		0	0	slider	96	96	0	255	
+row	Fast steps		146.Fast steps	0		0	0	toggle	0
+side	Left and right preview a change. A applies all three channels. B discards the draft.	255	0 to 255	Once	Red	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A

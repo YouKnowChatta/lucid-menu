@@ -1,0 +1,40 @@
+v2
+header	Lucid	Compact	0
+sec	Favourites	fav	1
+sec	Player	player	0
+sec	Jason & Lucia	chars	0
+sec	Police	police	0
+sec	Weapons	weapons	0
+sec	Vehicles	vehicles	0
+sec	Spawner	spawner	0
+sec	Teleport	teleport	0
+sec	World	world	0
+sec	Camera	camera	0
+sec	Appearance	look	0
+sec	Story	story	0
+sec	Settings	settings	0
+page	Lucid	1	13	0
+row	Favourites		fav	0		0	0	submenu	8 items
+row	Player		player	0		0	0	submenu	12 items
+row	Jason & Lucia		chars	0		0	0	submenu	8 items
+row	Police		police	0		0	0	submenu	5 items
+row	Weapons		weapons	0		0	0	submenu	10 items
+row	Vehicles		vehicles	0		0	0	submenu	15 items
+row	Spawner		spawner	0		0	0	submenu	6 items
+row	Teleport		teleport	0		0	0	submenu	7 items
+row	World		world	0		0	0	submenu	11 items
+row	Camera		camera	0		0	0	submenu	8 items
+row	Appearance		look	0		0	0	submenu	3 items
+row	Story		story	0		0	0	submenu	2 items
+row	Settings		settings	0		0	0	submenu	13 items
+side	Heal, Repair vehicle, To map marker…	8 items			Favourites	0	
+stat	Playing	unknown
+stat	Health	160/200
+stat	Wanted	0
+stat	Clock	21:40
+stat	Frozen	0
+stat	Weather	Natural
+stat	Criminal profile	unknown
+stat	Relationship	unknown
+look	3de0c2	right	normal	90
+live	A	B	◀▶	Up	Down	F4	RB + D-pad left	Hold A	LB	RB	LB RB
